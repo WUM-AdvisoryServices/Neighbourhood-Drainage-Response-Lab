@@ -1,0 +1,2 @@
+case_id,neighbourhood_code,public_landmark_code,event_id,observed_at,submitted_at,acknowledged_at,municipal_status,verified_at,follow_up_rain,recurrence,next_owner
+DR-001,N1,L01,SIM-01,2027-02-10T08:00+05:00,2027-02-10T08:20+05:00,2027-02-10T11:30+05:00,open,,not_observed,unknown,municipal_focal_point
